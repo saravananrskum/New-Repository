@@ -1,0 +1,20 @@
+package com.omrbranch.pojo.managefav;
+
+import java.util.ArrayList;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ManageFavorite_Output_Pojo {
+	
+	 public int status;
+	    public String message;
+	    public ArrayList<Datum_ManageFav> data;
+	    public int cart_count;
+	    public String currency;
+
+}

@@ -1,0 +1,54 @@
+{
+    "page": 2,
+    "per_page": 6,
+    "total": 18490,
+    "total_pages": 3082,
+    "data": [
+        {
+            "id": 705,
+            "flightName": "AirCanda",
+            "Country": "India",
+            "Destinations": "87",
+            "URL": "https:\/\/en.wikipedia.org\/wiki\/Air_India"
+        },
+        {
+            "id": 728,
+            "flightName": "AirIndia",
+            "Country": "India",
+            "Destinations": "87",
+            "URL": "https:\/\/en.wikipedia.org\/wiki\/Air_India"
+        },
+        {
+            "id": 735,
+            "flightName": "AirIndia",
+            "Country": "India",
+            "Destinations": "87",
+            "URL": "https:\/\/en.wikipedia.org\/wiki\/Air_India"
+        },
+        {
+            "id": 737,
+            "flightName": "AirCanada",
+            "Country": "Canada",
+            "Destinations": "87",
+            "URL": "https:\/\/en.wikipedia.org\/wiki\/Air_Canada"
+        },
+        {
+            "id": 748,
+            "flightName": "AirIndia",
+            "Country": "India",
+            "Destinations": "87",
+           "URL": "https:\/\/en.wikipedia.org\/wiki\/Air_India"
+        },
+        {
+            "id": 759,
+            "flightName": "AirIndia",
+            "Country": "India",
+            "Destinations": "87",
+            "URL": "https:\/\/en.wikipedia.org\/wiki\/Air_India"
+        }
+    ],
+    "support": {
+        "url": "https:\/\/www.omrbranch.com",
+        "text": "For Joining Automation Course, Please Contact-Velmurugan 9944152058"
+    }
+}
